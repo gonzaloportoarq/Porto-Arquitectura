@@ -11,7 +11,7 @@
   };
   function setMenu(open, restoreFocus = false) {
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.querySelector('.menu-label').textContent = open ? 'Cerrar' : 'Menú';
+    toggle.querySelector('.menu-label').textContent = open ? (toggle.dataset.closeLabel||'Cerrar') : (toggle.dataset.openLabel||'Menú');
     nav.classList.toggle('is-open', open);
     document.body.classList.toggle('menu-open', open);
     for (const node of document.querySelectorAll('main, footer')) node.inert = open;
@@ -35,8 +35,9 @@
     if (toggle.getAttribute('aria-expanded') !== 'true') return;
     if (event.key === 'Escape') { event.preventDefault(); setMenu(false, true); }
     if (event.key === 'Tab') {
-      const first = header.querySelector('.brand');
-      const last = navLinks.at(-1);
+      const focusable=[...header.querySelectorAll('a,button')].filter(node=>!node.hidden&&node.getClientRects().length);
+      const first = focusable[0];
+      const last = focusable.at(-1);
       if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
       else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
     }

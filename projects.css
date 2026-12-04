@@ -1,0 +1,82 @@
+/* Shared by the static catalog and every project detail. */
+.project-page, .catalog-page { background:var(--paper);color:var(--black); }
+.project-page .site-header, .catalog-page .site-header { color:var(--white); }
+.project-page main, .catalog-page main { padding-top:var(--header-height); }
+.project-intro, .catalog-intro { padding-block:clamp(2rem,5vw,4rem) clamp(2.5rem,5vw,4.5rem); }
+.breadcrumbs { display:flex;flex-wrap:wrap;gap:.65rem;font-size:.8125rem;color:var(--ink-muted);margin-bottom:3rem; }
+.breadcrumbs a { padding-block:.2rem; }
+.breadcrumbs a:hover { text-decoration:underline; }
+.project-title-row { display:flex;justify-content:space-between;align-items:flex-end;gap:2rem; }
+.project-title-row .eyebrow { color:var(--ink-muted);margin-bottom:1rem; }
+.project-title-row h1, .catalog-intro h1 { font-size:clamp(3rem,7.2vw,6.5rem);letter-spacing:-.055em; }
+.portfolio-return { flex-shrink:0;margin-bottom:.4rem; }
+.project-visual { margin-bottom:clamp(2rem,4vw,4rem); }
+.detail-figure { min-width:0; }
+.gallery-link { display:block;position:relative;background:#d7d4cd;overflow:hidden;cursor:zoom-in; }
+.gallery-link img { width:100%;height:auto; }
+.enlarge-label { position:absolute;right:1rem;bottom:1rem;background:var(--black);color:var(--white);padding:.65rem 1rem;font-size:.8125rem;font-weight:500; }
+.gallery-link:focus-visible { outline-offset:6px;outline-color:#75603c; }
+.gallery-link:hover .enlarge-label { background:var(--white);color:var(--black); }
+.detail-figure figcaption { display:flex;justify-content:space-between;gap:1rem;padding-top:1rem;border-top:1px solid var(--gold);margin-top:1rem;font-size:.8125rem;color:var(--ink-muted); }
+.gallery-image-count { font-variant-numeric:tabular-nums; }
+.detail-section { padding-block:clamp(2.5rem,5vw,4.5rem);border-top:1px solid var(--gold); }
+.detail-section h2 { font-size:clamp(2rem,3.4vw,3rem);margin-bottom:2rem; }
+.technical-list { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin:0; }
+.technical-list dt { font-size:.8125rem;color:var(--ink-muted); }
+.technical-list dd { margin:.4rem 0 0; }
+.detail-memory { display:grid;grid-template-columns:1fr 1.2fr;gap:3rem; }
+.detail-memory p+p { margin-top:1.5rem; }
+.detail-gallery { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2.5rem; }
+.detail-contact { display:flex;justify-content:space-between;align-items:center;gap:2rem;padding-block:1rem 4.5rem; }
+.detail-contact p { font-size:clamp(1.2rem,2vw,1.6rem);font-weight:300; }
+.other-projects { padding-block:clamp(3.5rem,6vw,5.5rem); }
+.other-projects h2 { margin-block:1.5rem 2.7rem;font-size:clamp(2.5rem,4.5vw,4rem); }
+.other-project-list a { display:grid;grid-template-columns:1fr 2fr auto;align-items:center;gap:1.5rem;border-top:1px solid var(--gold);padding-block:1.8rem; }
+.other-project-list a:last-child { border-bottom:1px solid #454038; }
+.other-project-list .eyebrow { color:var(--white-muted); }
+.other-project-name { font-size:clamp(1.8rem,3.5vw,3rem);font-weight:300;letter-spacing:-.035em; }
+.other-project-cta { font-size:.875rem;border-bottom:1px solid var(--gold); }
+.other-project-list a:hover .other-project-name { color:var(--gold); }
+.catalog-intro .eyebrow { color:var(--ink-muted);margin-bottom:1.5rem; }
+.catalog-intro-bottom { display:flex;justify-content:space-between;align-items:baseline;gap:2rem;margin-top:1.5rem; }
+.catalog-intro-bottom p { color:var(--ink-muted); }
+.catalog-projects { padding-bottom:6rem; }
+.catalog-pagination { display:flex;flex-wrap:wrap;gap:1rem;margin-top:3rem; }
+.catalog-pagination a { padding:.6rem 1rem;border:1px solid var(--ink-muted); }
+.catalog-pagination a[aria-current] { background:var(--black);color:var(--white); }
+.sr-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0; }
+body.gallery-open { overflow:hidden; }
+.image-viewer { position:fixed;inset:0;width:100%;max-width:none;height:100%;height:100dvh;max-height:none;margin:0;border:0;padding:1rem clamp(1rem,3vw,3rem);background:#090909;color:var(--white); }
+.image-viewer[open] { display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:1rem; }
+.image-viewer::backdrop { background:var(--black); }
+.viewer-toolbar { display:flex;justify-content:space-between;align-items:center;gap:1rem; }
+.viewer-counter { font-size:.875rem; }
+.viewer-close { min-height:44px;padding:.3rem .75rem;background:none;border:1px solid #666;cursor:pointer;font-size:.875rem; }
+.viewer-close span { font-size:1.5rem;margin-left:1rem;vertical-align:middle; }
+.viewer-stage { min-height:0;position:relative;display:flex;align-items:center;justify-content:center;touch-action:pan-y pinch-zoom; }
+.viewer-image { max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain; }
+.viewer-prev, .viewer-next { position:absolute;top:50%;transform:translateY(-50%);width:48px;height:56px;background:rgba(0,0,0,.8);border:1px solid #777;font-size:2rem;line-height:1;cursor:pointer; }
+.viewer-prev { left:0; }.viewer-next { right:0; }
+.viewer-caption { text-align:center;font-size:.875rem;color:var(--white-muted);padding:.2rem 0 max(.5rem,env(safe-area-inset-bottom)); }
+@media(max-width:800px) {
+  .project-title-row { align-items:flex-start;flex-direction:column;gap:1rem; }
+  .breadcrumbs { margin-bottom:2rem; }
+  .detail-memory { grid-template-columns:1fr;gap:1rem; }
+  .technical-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .other-project-list a { grid-template-columns:1fr auto;gap:.7rem 1rem; }
+  .other-project-list .eyebrow { grid-column:1/-1; }
+  .catalog-intro-bottom { flex-direction:column;gap:.5rem; }
+  .detail-contact { align-items:flex-start;flex-direction:column;gap:1.25rem; }
+}
+@media(max-width:540px) {
+  .project-intro { padding-top:1.8rem; }
+  .project-title-row h1, .catalog-intro h1 { font-size:clamp(2.7rem,12vw,4rem); }
+  .detail-gallery, .technical-list { grid-template-columns:1fr; }
+  .project-visual { width:100%; }
+  .detail-hero figcaption { margin-inline:var(--gutter); }
+  .detail-contact { padding-bottom:3rem; }
+  .enlarge-label { right:.8rem;bottom:.8rem;font-size:.75rem;padding:.5rem .75rem; }
+  .other-project-list a { grid-template-columns:1fr; }
+  .other-project-cta { justify-self:start; }
+  .image-viewer { padding-inline:.75rem; }
+}

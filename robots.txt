@@ -1,0 +1,7 @@
+# Contenido validado
+User-agent: *
+Allow: /
+Disallow: /review/
+Disallow: /tools/
+Disallow: /content/
+Sitemap: https://portoarquitectura.com/sitemap.xml

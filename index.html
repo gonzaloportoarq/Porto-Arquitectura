@@ -1,273 +1,142 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es-AR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Porto Arquitectura</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
-<style>
-
-:root{
-  --black:#050505;
-  --white:#f4efe6;
-  --muted:#a69d90;
-  --gold:#c3a05f;
-  --line:rgba(244,239,230,.14);
-}
-
-*{margin:0;padding:0;box-sizing:border-box}
-
-body{
-  font-family:'Montserrat',sans-serif;
-  background:var(--black);
-  color:var(--white);
-}
-
-a{text-decoration:none;color:inherit}
-
-img{
-  width:100%;
-  height:100%;
-  object-fit:cover;
-  display:block;
-}
-
-/* NAV */
-
-.nav{
-  position:fixed;
-  width:100%;
-  height:70px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:0 5vw;
-  background:rgba(0,0,0,0.8);
-  backdrop-filter:blur(12px);
-  z-index:100;
-}
-
-.brand{
-  font-weight:800;
-  letter-spacing:0.25em;
-}
-
-.nav-links{
-  display:flex;
-  gap:20px;
-  font-size:12px;
-}
-
-/* HERO */
-
-.hero{
-  display:grid;
-  grid-template-columns:1.2fr .8fr;
-  min-height:100vh;
-  padding-top:70px;
-}
-
-.hero-image img{
-  filter:brightness(.65);
-}
-
-.hero-content{
-  display:flex;
-  align-items:center;
-  padding:6vw;
-}
-
-h1{
-  font-size:80px;
-  font-weight:900;
-  line-height:.9;
-}
-
-.lead{
-  margin:25px 0;
-  color:#ccc;
-}
-
-.actions{
-  display:flex;
-  gap:15px;
-  flex-wrap:wrap;
-}
-
-.btn{
-  padding:14px 24px;
-  background:var(--gold);
-  color:black;
-  font-size:12px;
-}
-
-.btn-outline{
-  padding:14px 24px;
-  border:1px solid #777;
-  font-size:12px;
-}
-
-/* PROYECTOS */
-
-.section{
-  padding:100px 5vw;
-}
-
-.projects{
-  display:grid;
-  grid-template-columns:1.5fr 1fr;
-  gap:1px;
-  background:var(--line);
-  border:1px solid var(--line);
-}
-
-.project{
-  position:relative;
-  min-height:70vh;
-}
-
-.project.large{
-  min-height:85vh;
-}
-
-.project img{
-  transition:.6s;
-  filter:brightness(.7);
-}
-
-.project:hover img{
-  transform:scale(1.05);
-  filter:brightness(.55);
-}
-
-.project-info{
-  position:absolute;
-  bottom:30px;
-  left:30px;
-}
-
-.project-info span{
-  color:var(--gold);
-  font-size:11px;
-  letter-spacing:.2em;
-}
-
-.project-info h3{
-  font-size:40px;
-}
-
-/* CONTACTO */
-
-.contact{
-  padding:100px 5vw;
-}
-
-@media(max-width:900px){
-
-.hero{grid-template-columns:1fr}
-
-.projects{
-  grid-template-columns:1fr;
-}
-
-.project,
-.project.large{
-  min-height:60vh;
-}
-
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- NAV -->
-<div class="nav">
-  <div class="brand">PORTO ARQUITECTURA</div>
-  <div class="nav-links">
-    <a href="#proyectos">Proyectos</a>
-    <a href="#contacto">Contacto</a>
-  </div>
-</div>
-
-<!-- HERO -->
-<section class="hero">
-
-<div class="hero-image">
-<img src="render-tuyuti.jpg">
-</div>
-
-<div class="hero-content">
-<div>
-
-<h1>Arquitectura<br>real</h1>
-
-<p class="lead">
-Proyecto, documentación y dirección de obra en Canning, Ezeiza y Zona Sur.
-</p>
-
-<div class="actions">
-
-<a class="btn" href="https://wa.me/5491161309100" target="_blank">
-Iniciar proyecto
-</a>
-
-<a class="btn-outline" href="https://www.instagram.com/portoarquitectura_" target="_blank">
-Instagram
-</a>
-
-</div>
-
-</div>
-</div>
-
-</section>
-
-<!-- PROYECTOS -->
-<section id="proyectos" class="section">
-
-<h2 style="margin-bottom:40px;">Proyectos</h2>
-
-<div class="projects">
-
-<div class="project large">
-<img src="./render-tuyuti.jpg">
-<div class="project-info">
-<span>Obra en ejecución</span>
-<h3>Tuyutí 437</h3>
-</div>
-</div>
-
-<div class="project">
-<img src="./el-amanecer.jpg">
-<div class="project-info">
-<span>Departamentos</span>
-<h3>El Amanecer</h3>
-</div>
-</div>
-
-</div>
-
-</section>
-
-<!-- CONTACTO -->
-<section id="contacto" class="contact">
-
-<h2>Contacto</h2>
-
-<p style="margin:20px 0;">
-contacto@portoarquitectura.com
-</p>
-
-<a class="btn" href="https://www.instagram.com/portoarquitectura_" target="_blank">
-Ver Instagram
-</a>
-
-</section>
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Porto Arquitectura | Proyecto, dirección y gestión de obras</title>
+  <meta name="description" content="Estudio de arquitectura fundado por Gonzalo Porto. Proyecto, documentación, dirección y gestión integral de obras en Canning, Ezeiza y Zona Sur.">
+  <meta property="og:url" content="https://portoarquitectura.com/"><meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Porto Arquitectura — Arquitectura real.">
+  <meta property="og:description" content="Proyecto, dirección y gestión integral de obras. Conocé el estudio y nuestros proyectos seleccionados.">
+  <meta property="og:image" content="https://portoarquitectura.com/assets/images/publicados/tuyuti/portada-1672.webp">
+  <meta property="og:image:alt" content="Render de Tuyutí 429: fachada del edificio de oficinas con parasoles verticales y acceso desde la calle.">
+  <link rel="canonical" href="https://portoarquitectura.com/">
+  <link rel="preload" href="assets/fonts/montserrat-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="portfolio.css"><script src="hero.js" defer></script><script src="script.js" defer></script>
+<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json" data-institutional>{"@context":"https://schema.org","@type":"Organization","name":"Porto Arquitectura","url":"https://portoarquitectura.com/","logo":"https://portoarquitectura.com/assets/brand/LOGO.jpg","telephone":"+5491161309100","email":"contacto@portoarquitectura.com","sameAs":["https://www.instagram.com/portoarquitectura_"],"founder":{"@type":"Person","name":"Gonzalo Porto","jobTitle":"Arquitecto"},"areaServed":["Canning","Ezeiza","Zona Sur de Buenos Aires"],"description":"Proyecto arquitectónico, documentación ejecutiva y BIM, dirección y gestión de obras."}</script><link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png"><link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png"></head>
+<body data-page="home">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-label="Porto Arquitectura — Inicio"><img src="assets/brand/LOGO.jpg" width="2066" height="1338" alt="Porto Arquitectura"></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navegacion" hidden><span class="menu-label">Menú</span><span class="menu-lines" aria-hidden="true"></span></button>
+      <nav id="navegacion" class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio" aria-current="location">Inicio</a><a href="#proyectos">Proyectos</a><a href="#estudio">Estudio</a><a href="#servicios">Servicios</a><a class="nav-contact" href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido" tabindex="-1">
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <!-- HERO_SLIDES:START -->
+<div class="hero-slides" data-hero><div class="hero-slide is-active" data-title="Tuyutí 429" data-category="Arquitectura corporativa"><img src="assets/images/publicados/tuyuti/portada-1672.webp" srcset="assets/images/publicados/tuyuti/portada-640.webp 640w, assets/images/publicados/tuyuti/portada-960.webp 960w, assets/images/publicados/tuyuti/portada-1440.webp 1440w, assets/images/publicados/tuyuti/portada-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Render de Tuyutí 429: fachada del edificio de oficinas con parasoles verticales y acceso desde la calle." fetchpriority="high"></div><div class="hero-slide" data-title="Proyecto Santo Tomás" data-category="Arquitectura residencial" aria-hidden="true"><img data-src="assets/images/publicados/santo-tomas/portada-1672.webp" data-srcset="assets/images/publicados/santo-tomas/portada-640.webp 640w, assets/images/publicados/santo-tomas/portada-960.webp 960w, assets/images/publicados/santo-tomas/portada-1440.webp 1440w, assets/images/publicados/santo-tomas/portada-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="Render de Proyecto Santo Tomás: frente de la vivienda con acceso vehicular y expansión en planta alta." loading="lazy" decoding="async"></div><div class="hero-slide" data-title="Proyecto Bufano" data-category="Arquitectura residencial" aria-hidden="true"><img data-src="assets/images/publicados/bufano/portada-1445.webp" data-srcset="assets/images/publicados/bufano/portada-640.webp 640w, assets/images/publicados/bufano/portada-960.webp 960w, assets/images/publicados/bufano/portada-1440.webp 1440w, assets/images/publicados/bufano/portada-1445.webp 1445w" sizes="100vw" width="1445" height="1088" alt="Render de Proyecto Bufano: frente de la vivienda con ampliación en altura y carpinterías vidriadas." loading="lazy" decoding="async"></div></div><div class="hero-controls" hidden><button type="button" data-hero-prev aria-label="Proyecto anterior">‹</button><span class="hero-count">1 / 3</span><button type="button" data-hero-next aria-label="Proyecto siguiente">›</button><button type="button" data-hero-pause aria-pressed="false">Pausar</button></div>
+<!-- HERO_SLIDES:END -->
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow">Estudio de arquitectura</p>
+        <h1 id="hero-title">Arquitectura<br>real.</h1>
+        <p class="hero-description">Proyecto, dirección y<br class="mobile-break"> gestión integral de obras.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://wa.me/5491161309100?text=Hola%2C%20estuve%20viendo%20la%20p%C3%A1gina%20de%20Porto%20Arquitectura%20y%20quisiera%20consultarles%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer">Iniciar un proyecto</a>
+          <a class="button button-glass" href="#proyectos">Explorar proyectos</a>
+        </div>
+      </div>
+      <div class="hero-bottom container"><a class="scroll-cue" href="#proyectos"><span class="scroll-line" aria-hidden="true"></span>Descubrir el estudio</a><p class="hero-caption"><span>Tuyutí 429</span>Render de proyecto</p></div>
+    </section>
+
+    <section id="proyectos" class="projects-section section light-section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow section-index"><span>01</span> / Proyectos</p><div class="heading-main"><h2 id="projects-title">Proyectos<br>seleccionados.</h2><p>Arquitectura residencial y corporativa.<br>Distintas escalas, atención al detalle.</p></div></div>
+        <div class="project-list">
+<!-- FEATURED:START -->
+<article class="project project-tuyuti" data-typology="corporativa" data-typologies="corporativa" data-disciplines="proyecto direccion administracion" data-collection="porto" data-search="Tuyutí 429 Arquitectura corporativa Edificio de oficinas corporativas" aria-labelledby="tuyuti-429-title">
+  <a class="project-link" href="proyectos/tuyuti-429/" aria-labelledby="tuyuti-429-title">
+    <figure><div class="project-image"><img src="assets/images/publicados/tuyuti/portada-1672.webp" srcset="assets/images/publicados/tuyuti/portada-640.webp 640w, assets/images/publicados/tuyuti/portada-960.webp 960w, assets/images/publicados/tuyuti/portada-1440.webp 1440w, assets/images/publicados/tuyuti/portada-1672.webp 1672w" sizes="(min-width: 1440px) 600px, (min-width: 701px) 44vw, 90vw" width="1672" height="941" alt="Render de Tuyutí 429: fachada del edificio de oficinas con parasoles verticales y acceso desde la calle." loading="lazy" decoding="async"><span class="image-label">Render de proyecto</span><span class="project-image-action" aria-hidden="true">Ver proyecto</span></div>
+    <figcaption class="project-caption"><div class="project-name"><p class="eyebrow">Arquitectura corporativa</p><h3 id="tuyuti-429-title">Tuyutí 429</h3></div><span class="project-open">Ver proyecto</span></figcaption></figure>
+  </a></article>
+<article class="project project-amanecer" data-typology="residencial" data-typologies="residencial" data-disciplines="proyecto documentacion direccion administracion" data-collection="porto" data-search="Proyecto Santo Tomás Arquitectura residencial Vivienda unifamiliar de alta gama" aria-labelledby="santo-tomas-title">
+  <a class="project-link" href="proyectos/santo-tomas/" aria-labelledby="santo-tomas-title">
+    <figure><div class="project-image"><img src="assets/images/publicados/santo-tomas/portada-1672.webp" srcset="assets/images/publicados/santo-tomas/portada-640.webp 640w, assets/images/publicados/santo-tomas/portada-960.webp 960w, assets/images/publicados/santo-tomas/portada-1440.webp 1440w, assets/images/publicados/santo-tomas/portada-1672.webp 1672w" sizes="(min-width: 1440px) 600px, (min-width: 701px) 44vw, 90vw" width="1672" height="941" alt="Render de Proyecto Santo Tomás: frente de la vivienda con acceso vehicular y expansión en planta alta." loading="lazy" decoding="async"><span class="image-label">Render de proyecto</span><span class="project-image-action" aria-hidden="true">Ver proyecto</span></div>
+    <figcaption class="project-caption"><div class="project-name"><p class="eyebrow">Arquitectura residencial</p><h3 id="santo-tomas-title">Proyecto Santo Tomás</h3></div><span class="project-open">Ver proyecto</span></figcaption></figure>
+  </a></article>
+<article class="project project-tuyuti" data-typology="residencial" data-typologies="residencial reformas" data-disciplines="proyecto documentacion" data-collection="porto" data-search="Proyecto Bufano Arquitectura residencial Vivienda unifamiliar" aria-labelledby="bufano-title">
+  <a class="project-link" href="proyectos/bufano/" aria-labelledby="bufano-title">
+    <figure><div class="project-image"><img src="assets/images/publicados/bufano/portada-1445.webp" srcset="assets/images/publicados/bufano/portada-640.webp 640w, assets/images/publicados/bufano/portada-960.webp 960w, assets/images/publicados/bufano/portada-1440.webp 1440w, assets/images/publicados/bufano/portada-1445.webp 1445w" sizes="(min-width: 1440px) 600px, (min-width: 701px) 44vw, 90vw" width="1445" height="1088" alt="Render de Proyecto Bufano: frente de la vivienda con ampliación en altura y carpinterías vidriadas." loading="lazy" decoding="async"><span class="image-label">Render de proyecto</span><span class="project-image-action" aria-hidden="true">Ver proyecto</span></div>
+    <figcaption class="project-caption"><div class="project-name"><p class="eyebrow">Arquitectura residencial</p><h3 id="bufano-title">Proyecto Bufano</h3></div><span class="project-open">Ver proyecto</span></figcaption></figure>
+  </a></article>
+<article class="project project-amanecer" data-typology="residencial" data-typologies="residencial desarrollo" data-disciplines="proyecto" data-collection="porto" data-search="Proyecto El Amanecer Arquitectura residencial Edificio residencial multifamiliar" aria-labelledby="el-amanecer-title">
+  <a class="project-link" href="proyectos/el-amanecer/" aria-labelledby="el-amanecer-title">
+    <figure><div class="project-image"><img src="assets/images/publicados/el-amanecer/portada-1672.webp" srcset="assets/images/publicados/el-amanecer/portada-640.webp 640w, assets/images/publicados/el-amanecer/portada-960.webp 960w, assets/images/publicados/el-amanecer/portada-1440.webp 1440w, assets/images/publicados/el-amanecer/portada-1672.webp 1672w" sizes="(min-width: 1440px) 600px, (min-width: 701px) 44vw, 90vw" width="1672" height="941" alt="Render de Proyecto El Amanecer: edificio residencial con balcones, vegetación y planta baja libre." loading="lazy" decoding="async"><span class="image-label">Render de proyecto</span><span class="project-image-action" aria-hidden="true">Ver proyecto</span></div>
+    <figcaption class="project-caption"><div class="project-name"><p class="eyebrow">Arquitectura residencial</p><h3 id="el-amanecer-title">Proyecto El Amanecer</h3></div><span class="project-open">Ver proyecto</span></figcaption></figure>
+  </a></article>
+<!-- FEATURED:END -->
+        </div>
+        <div class="portfolio-more"><a class="text-link" href="proyectos/">Explorar el portfolio completo</a></div>
+      </div>
+    </section>
+
+    <section id="estudio" class="studio-section section dark-section" aria-labelledby="studio-title"><div class="container">
+      <div class="section-topline"><p class="eyebrow section-index"><span>02</span> / El estudio</p><p class="eyebrow studio-location">Canning · Ezeiza · Zona Sur</p></div>
+      <!-- FOUNDER_PORTRAIT:START -->
+
+<!-- FOUNDER_PORTRAIT:END -->
+      <div class="studio-layout"><h2 id="studio-title">Diseñar.<br>Resolver.<br><span>Construir.</span></h2><div class="studio-copy">
+<p class="studio-intro">Diseño, planificación y resolución técnica.</p>
+<p>Porto Arquitectura es un estudio liderado por el arquitecto Gonzalo Porto, especializado en diseño arquitectónico, documentación ejecutiva, metodología BIM, dirección y administración integral de obras.</p>
+<p>Desarrollamos arquitectura residencial y corporativa, reformas, ampliaciones y proyectos de desarrollo inmobiliario. Trabajamos principalmente en Canning, Ezeiza, Zona Sur y Buenos Aires.</p>
+<p>Nuestra metodología articula el diseño con la coordinación de especialidades, el control de calidad y la administración eficiente de los recursos. Cada encargo se aborda con un alcance profesional definido y una planificación acorde a sus necesidades.</p>
+<div class="founder"><p>Gonzalo Porto</p><span>Arquitecto · Fundador</span></div><a class="text-link" href="#contacto">Conversemos sobre tu proyecto</a>
+      </div></div>
+    </div></section>
+
+    <section id="servicios" class="services-section section light-section" aria-labelledby="services-title"><div class="container">
+      <div class="section-heading"><p class="eyebrow section-index"><span>03</span> / Servicios</p><div class="heading-main"><h2 id="services-title">De la idea<br>a la obra.</h2><p>Un abordaje integral.<br>El alcance que cada proyecto necesita.</p></div></div>
+      <div class="service-list">
+        <article class="service"><span class="service-number" aria-hidden="true">01</span><h3>Proyecto<br>arquitectónico</h3><p>Diseño de espacios, usos y materialidad a partir del programa y las condiciones del lugar. Desarrollo de propuestas residenciales, corporativas y de inversión inmobiliaria.</p><!-- SERVICE_proyecto:START -->
+
+<!-- SERVICE_proyecto:END --></article>
+        <article class="service"><span class="service-number" aria-hidden="true">02</span><h3>Documentación<br>ejecutiva y BIM</h3><p>Documentación ejecutiva y modelos BIM para coordinar especialidades, resolver detalles y organizar la información necesaria para construir.</p><!-- SERVICE_documentacion-bim:START -->
+
+<!-- SERVICE_documentacion-bim:END --></article>
+        <article class="service"><span class="service-number" aria-hidden="true">03</span><h3>Dirección<br>de obra</h3><p>Seguimiento de la ejecución, coordinación técnica y control de calidad para verificar la correspondencia entre el proyecto y la obra.</p><!-- SERVICE_direccion:START -->
+
+<!-- SERVICE_direccion:END --></article>
+        <article class="service"><span class="service-number" aria-hidden="true">04</span><h3>Gestión<br>integral</h3><p>Planificación y administración de etapas, equipos y recursos. Coordinación y supervisión según el alcance acordado para cada proyecto.</p><!-- SERVICE_gestion:START -->
+
+<!-- SERVICE_gestion:END --></article>
+      </div>
+    </div></section>
+
+    <section id="metodologia" class="method-section section dark-section" aria-labelledby="method-title"><div class="container">
+      <div class="section-heading"><p class="eyebrow section-index"><span>04</span> / Metodología</p><div class="heading-main"><h2 id="method-title">Del concepto<br>a la realidad.</h2><p>Un recorrido de trabajo para dar<br>forma y continuidad al proyecto.</p></div></div>
+      <ol class="method-list">
+        <li><span class="method-number" aria-hidden="true">01</span><h3>Diseñar</h3><p>Explorar las necesidades y dar forma a una propuesta arquitectónica.</p></li>
+        <li><span class="method-number" aria-hidden="true">02</span><h3>Desarrollar</h3><p>Resolver el proyecto y su documentación técnica.</p></li>
+        <li><span class="method-number" aria-hidden="true">03</span><h3>Planificar</h3><p>Coordinar las etapas, los recursos y la ejecución de la obra.</p></li>
+        <li><span class="method-number" aria-hidden="true">04</span><h3>Materializar</h3><p>Dirigir la construcción según el alcance acordado.</p></li>
+      </ol>
+    </div></section>
+
+    <section id="contacto" class="contact-section section light-section" aria-labelledby="contact-title"><div class="container">
+      <p class="eyebrow section-index"><span>05</span> / Contacto</p>
+      <div class="contact-layout"><div><h2 id="contact-title">Tu próximo<br>proyecto<br>empieza acá.</h2><p class="contact-intro">Contanos qué tenés en mente.<br>Conversemos sobre cómo llevarlo adelante.</p><a class="button button-dark" href="https://wa.me/5491161309100?text=Hola%2C%20estuve%20viendo%20la%20p%C3%A1gina%20de%20Porto%20Arquitectura%20y%20quisiera%20consultarles%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer">Iniciar un proyecto</a></div>
+      <div class="contact-details">
+        <div class="contact-item"><h3>Escribinos</h3><a href="mailto:contacto@portoarquitectura.com">contacto@portoarquitectura.com</a></div>
+        <div class="contact-item"><h3>WhatsApp</h3><a href="https://wa.me/5491161309100?text=Hola%2C%20estuve%20viendo%20la%20p%C3%A1gina%20de%20Porto%20Arquitectura%20y%20quisiera%20consultarles%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer">+54 9 11 6130-9100</a></div>
+        <div class="contact-item"><h3>Seguinos</h3><a href="https://www.instagram.com/portoarquitectura_" target="_blank" rel="noopener noreferrer">Instagram · @portoarquitectura_</a></div>
+        <div class="contact-item"><h3>Zona de trabajo</h3><p>Canning, Ezeiza y Zona Sur.<br>Buenos Aires, Argentina.</p></div>
+      </div></div>
+    </div></section>
+  </main>
+  <footer class="site-footer dark-section"><div class="container">
+    <div class="footer-main"><a class="brand footer-brand" href="#inicio" aria-label="Porto Arquitectura — Volver al inicio"><img src="assets/brand/LOGO.jpg" width="2066" height="1338" alt="Porto Arquitectura" loading="lazy"></a><p>Proyecto. Dirección.<br>Arquitectura real.</p></div>
+    <div class="footer-bottom"><p>© Porto Arquitectura</p><a href="#inicio">Volver al inicio</a></div>
+  </div></footer>
+  <a class="whatsapp-float" href="https://wa.me/5491161309100?text=Hola%2C%20estuve%20viendo%20la%20p%C3%A1gina%20de%20Porto%20Arquitectura%20y%20quisiera%20consultarles%20por%20un%20proyecto." target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp (se abre en otra pestaña)">
+    <svg viewBox="0 0 24 24" width="29" height="29" fill="currentColor" aria-hidden="true"><path d="M20.52 3.449A11.81 11.81 0 0 0 12.116 0C5.56 0 .225 5.335.222 11.893c0 2.096.547 4.142 1.588 5.945L.12 24l6.305-1.654a11.88 11.88 0 0 0 5.683 1.448h.005c6.555 0 11.89-5.336 11.893-11.894a11.82 11.82 0 0 0-3.487-8.451ZM12.114 21.785h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.742.982.999-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.002-5.45 4.437-9.884 9.888-9.884a9.82 9.82 0 0 1 6.99 2.897 9.82 9.82 0 0 1 2.894 6.994c-.003 5.451-4.438 9.885-9.888 9.885Zm5.423-7.402c-.297-.149-1.758-.867-2.03-.967-.272-.099-.47-.149-.669.149-.198.297-.767.967-.941 1.165-.173.199-.347.223-.644.074-.297-.148-1.255-.462-2.39-1.474-.884-.788-1.481-1.761-1.654-2.059-.174-.297-.019-.458.13-.606.134-.133.297-.347.446-.521.148-.174.198-.298.297-.496.1-.199.05-.372-.025-.521-.074-.149-.669-1.612-.916-2.208-.241-.579-.486-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.273.297-1.04 1.016-1.04 2.479s1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.005-1.413.248-.694.248-1.289.174-1.413-.075-.124-.273-.198-.57-.347Z"/></svg>
+    <span class="whatsapp-tooltip" aria-hidden="true">Conversemos por WhatsApp</span>
+  </a>
+  <aside class="whatsapp-welcome" aria-label="Invitación a conversar" hidden><button class="welcome-close" type="button" aria-label="Cerrar mensaje de WhatsApp">×</button><p>¿Tenés un proyecto en mente?<br><span>Conversemos por WhatsApp.</span></p></aside>
 </body>
 </html>
